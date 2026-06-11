@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+rake-nltk
+networkx
+yake
+sentence-transformers
+python-multipart
+nltk
+pandas
+PyPDF2
+python-docx
